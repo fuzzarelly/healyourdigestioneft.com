@@ -222,6 +222,17 @@
       .lede { margin-bottom: 32px; }
     }
   </style>
+<script type="speculationrules">
+{
+  "prefetch": [{
+    "where": { "and": [
+      { "href_matches": "/*" },
+      { "not": { "href_matches": ["/gut-script*", "/map-success*", "/map-thank-you*", "/thank-you*"] } }
+    ]},
+    "eagerness": "moderate"
+  }]
+}
+</script>
 </head>
 <body>
 
