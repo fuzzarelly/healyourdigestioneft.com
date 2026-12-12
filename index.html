@@ -204,12 +204,12 @@
     "url": "https://www.michaelhetherington.com/",
     "image": "https://healyourdigestioneft.com/assets/bio%20pic%201.jpg",
     "jobTitle": "IICT-accredited EFT Practitioner and Trainer",
-    "description": "Michael holds a Bachelor of Health Science (Traditional Chinese Medicine / Acupuncture) and is an IICT-accredited EFT Practitioner and Trainer. In 10+ years of clinical practice he has worked with 1,000+ students and clients, and 40,000+ people subscribe to his YouTube channel, @MichaelHetherington. His work brings EFT together with Chinese medicine's organ-emotion framework and nervous system regulation.",
+    "description": "Michael holds a Bachelor of Health Science (Traditional Chinese Medicine) and is an IICT-accredited EFT Practitioner and Trainer. In 10+ years of clinical practice he has worked with 1,000+ students and clients, and 40,000+ people subscribe to his YouTube channel, @MichaelHetherington. His work brings EFT together with Chinese medicine's organ-emotion framework and nervous system regulation.",
     "hasCredential": [
       {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "degree",
-        "name": "Bachelor of Health Science (Traditional Chinese Medicine / Acupuncture)"
+        "name": "Bachelor of Health Science (Traditional Chinese Medicine)"
       },
       {
         "@type": "EducationalOccupationalCredential",
@@ -526,7 +526,7 @@
 
     /* --- Teacher --- */
     .teacher { display: flex; gap: 16px; align-items: center; max-width: 720px; margin: 0 auto; }
-    .teacher img { flex: 0 0 84px; width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: top center; }
+    .teacher img { flex: 0 0 104px; width: 104px; height: 104px; border-radius: 50%; object-fit: cover; object-position: top center; }
     /* Sits beside the photo, so it stays left-aligned. */
     .section .teacher h2 { font-size: 1.3rem; margin: 0 0 4px; max-width: none; text-align: left; }
 
@@ -602,6 +602,10 @@
     .research .sources a { color: var(--link); }
     .teacher a { color: var(--link); }
     .teacher picture { flex-shrink: 0; }
+    /* Bio on a dark band: white text, warm highlight for the link. */
+    .teacher-section { padding: 36px 0; }
+    .teacher-section .teacher h2, .teacher-section .teacher p { color: var(--on-dark); }
+    .teacher-section .teacher a { color: var(--hl); }
     .glance { margin: 12px 0 14px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 16px; }
     .glance div { padding: 10px 0; border-bottom: 1px solid var(--line); }
     .glance div:last-child { border-bottom: 0; }
@@ -653,7 +657,8 @@
       .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; }
       .long-quotes { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-columns: auto; overflow: visible; }
       .fit { grid-template-columns: 1fr 1fr; padding: 22px 24px; gap: 28px; }
-      .teacher img { flex-basis: 120px; width: 120px; height: 120px; }
+      .teacher img { flex-basis: 150px; width: 150px; height: 150px; }
+      .teacher-section { padding: 56px 0; }
       .glance { padding: 6px 24px; }
       .glance div { display: grid; grid-template-columns: 140px 1fr; gap: 24px; align-items: baseline; }
       .glance dd { margin: 0; }
@@ -903,7 +908,7 @@
     </section>
 
     <!-- 9b. WHAT THE RESEARCH SAYS (claims checked against the two sources listed; don't widen them) -->
-    <section class="section section--sand" id="research" style="padding-bottom:8px;">
+    <section class="section section--sand" id="research">
       <div class="wrap">
         <span class="eyebrow">What the research says</span>
         <h2>Is there research behind EFT tapping for stress and digestion?</h2>
@@ -917,21 +922,21 @@
     </section>
 
     <!-- 10. YOUR TEACHER -->
-    <section class="section section--sand" style="padding-top:36px;padding-bottom:36px;">
+    <section class="section section--dark teacher-section" id="teacher">
       <div class="wrap"><div class="teacher">
         <picture>
           <source srcset="assets/bio%20pic%201.webp" type="image/webp" />
-          <img src="assets/bio%20pic%201.jpg" alt="Michael Hetherington" width="120" height="120" loading="lazy" decoding="async" />
+          <img src="assets/bio%20pic%201.jpg" alt="Michael Hetherington" width="150" height="150" loading="lazy" decoding="async" />
         </picture>
         <div>
           <h2>Your teacher: Michael Hetherington</h2>
-          <p>Michael holds a Bachelor of Health Science (Traditional Chinese Medicine / Acupuncture) and is an IICT-accredited EFT Practitioner and Trainer. In 10+ years of clinical practice he has worked with 1,000+ students and clients, and 40,000+ people subscribe to his YouTube channel, <a href="https://www.youtube.com/@michaelhetherington" target="_blank" rel="noopener noreferrer">@MichaelHetherington</a>. His work brings EFT together with Chinese medicine's organ-emotion framework and nervous system regulation.</p>
+          <p>Michael holds a Bachelor of Health Science (Traditional Chinese Medicine) and is an IICT-accredited EFT Practitioner and Trainer. In 10+ years of clinical practice he has worked with 1,000+ students and clients, and 40,000+ people subscribe to his YouTube channel, <a href="https://www.youtube.com/@michaelhetherington" target="_blank" rel="noopener noreferrer">@MichaelHetherington</a>. His work brings EFT together with Chinese medicine's organ-emotion framework and nervous system regulation.</p>
         </div>
       </div></div>
     </section>
 
     <!-- 11. PROGRAM AT A GLANCE + FOR YOU / NOT FOR YOU (keep facts in step with the offer card and the Course JSON-LD) -->
-    <section class="section section--sand" style="padding-top:0;" id="at-a-glance">
+    <section class="section section--sand" id="at-a-glance">
       <div class="wrap">
         <h2>Program at a glance</h2>
         <dl class="glance">
